@@ -1,4 +1,4 @@
-### Hey, I'm Joseph
+### Hey, I'm Joseph B
 
 [![X @olorosia](https://img.shields.io/badge/X-@olorosia-000?style=flat&logo=x)](https://x.com/olorosia)
 
