@@ -1,6 +1,12 @@
 ### Hey, I'm Joseph B. I build software for teams that need an integration fixed, a service sped up or a product shipped.
 
-See client work and open source contributions (https://jabla.dev/portfolio) · Start a project (https://jabla.dev/portfolio#contact)
+### Have something interesting to build?
+
+I'm available for select contract projects involving AI tooling,
+distributed systems, and backend infrastructure.
+
+[![Portfolio](https://img.shields.io/badge/View_my_work-1C2541?style=for-the-badge&logo=github&logoColor=white)](https://jabla.dev/portfolio)
+[![Contact](https://img.shields.io/badge/Start_a_project-E9B949?style=for-the-badge&logo=maildotru&logoColor=151B2B)](https://jabla.dev/portfolio#contact)
 
 #### Building
 
