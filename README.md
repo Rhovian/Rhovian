@@ -1,6 +1,6 @@
 ### Hey, I'm Joseph B. I build software for teams that need an integration fixed, a service sped up or a product shipped.
 
-[![X @olorosia](https://img.shields.io/badge/X-@olorosia-000?style=flat&logo=x)](https://x.com/olorosia)
+See client work and open source contributions (https://jabla.dev/portfolio) · Start a project (https://jabla.dev/portfolio#contact)
 
 #### Building
 
